@@ -1,0 +1,52 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://w3id.org/cedricdcc/my-ontologies/.well-known/api-catalog",
+      "profile": [
+        {
+          "href": "https://www.rfc-editor.org/info/rfc9727"
+        }
+      ],
+      "item": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/catalog",
+          "title": "My Test Ontologies"
+        },
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/",
+          "title": "My Test Ontologies Collection"
+        }
+      ]
+    },
+    {
+      "anchor": "https://w3id.org/cedricdcc/my-ontologies/catalog",
+      "profile": [
+        {
+          "href": "https://www.w3.org/TR/vocab-dcat-3/"
+        }
+      ],
+      "service-desc": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/catalog.ttl",
+          "type": "text/turtle"
+        },
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/catalog.jsonld",
+          "type": "application/ld+json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/catalog.html",
+          "type": "text/html"
+        }
+      ],
+      "status": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/rt-state.json",
+          "type": "application/json"
+        }
+      ]
+    }
+  ]
+}

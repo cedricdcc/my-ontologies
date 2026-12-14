@@ -1,0 +1,131 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0",
+      "alternate": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/sensor-ontology.jsonld",
+          "type": "application/ld+json"
+        },
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/sensor-ontology.rdf",
+          "type": "application/rdf+xml"
+        },
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/sensor-ontology.html",
+          "type": "text/html"
+        },
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/sensor-ontology.ttl",
+          "type": "text/turtle"
+        }
+      ],
+      "cite-as": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0"
+        }
+      ],
+      "describedby": [
+        {
+          "href": "https://cedricdcc.github.io/my-ontologies/sensor-ontology/1.0.0/sensor-ontology.html"
+        },
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/catalog.ttl",
+          "type": "text/turtle"
+        }
+      ],
+      "version-history": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/linkset.json",
+          "type": "application/linkset+json"
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/"
+        }
+      ],
+      "profile": [
+        {
+          "href": "https://w3id.org/mod/profile/owl-ontology"
+        }
+      ]
+    },
+    {
+      "anchor": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/sensor-ontology.jsonld",
+      "self": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0"
+        }
+      ],
+      "cite-as": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0"
+        }
+      ],
+      "linkset": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/linkset.json",
+          "type": "application/linkset+json"
+        }
+      ]
+    },
+    {
+      "anchor": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/sensor-ontology.rdf",
+      "self": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0"
+        }
+      ],
+      "cite-as": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0"
+        }
+      ],
+      "linkset": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/linkset.json",
+          "type": "application/linkset+json"
+        }
+      ]
+    },
+    {
+      "anchor": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/sensor-ontology.html",
+      "self": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0"
+        }
+      ],
+      "cite-as": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0"
+        }
+      ],
+      "linkset": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/linkset.json",
+          "type": "application/linkset+json"
+        }
+      ]
+    },
+    {
+      "anchor": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/sensor-ontology.ttl",
+      "self": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0"
+        }
+      ],
+      "cite-as": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0"
+        }
+      ],
+      "linkset": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/linkset.json",
+          "type": "application/linkset+json"
+        }
+      ]
+    }
+  ]
+}

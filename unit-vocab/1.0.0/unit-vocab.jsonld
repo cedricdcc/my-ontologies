@@ -1,0 +1,145 @@
+[
+  {
+    "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab#Meter",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "The SI base unit of length."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "m"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "meter"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab#Second",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "The SI base unit of time."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "s"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "second"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab#DegreeCelsius",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "A derived SI unit of temperature on the Celsius scale."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "degC"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "degree Celsius"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+    ],
+    "http://purl.org/dc/terms/creator": [
+      {
+        "@id": "https://github.com/cedricdcc"
+      }
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "A minimal SKOS controlled vocabulary of measurement units serialized in RDF/XML."
+      }
+    ],
+    "http://purl.org/dc/terms/hasVersion": [
+      {
+        "@value": "1.0.0"
+      }
+    ],
+    "http://purl.org/dc/terms/license": [
+      {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "Measurement Units Vocabulary"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#hasTopConcept": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab#DegreeCelsius"
+      },
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab#Meter"
+      },
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab#Second"
+      }
+    ]
+  }
+]

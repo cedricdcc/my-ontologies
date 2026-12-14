@@ -1,0 +1,84 @@
+@prefix : <https://w3id.org/cedricdcc/my-ontologies/test-ontology#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cedricdcc/my-ontologies/test-ontology> a owl:Ontology ;
+    owl:versionIRI <https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0> ;
+    owl:versionInfo "1.0.0" ;
+    dct:title "Test Observation Ontology"@en ;
+    dct:description "A minimal OWL 2 test ontology for validating the Radical Transparency Catalog GitHub Action."@en ;
+    dct:created "2026-12-14"^^xsd:date ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:creator <https://github.com/cedricdcc> ;
+    dct:conformsTo <https://w3id.org/mod/profile/owl-ontology> .
+
+### Classes ###
+
+:Observation a owl:Class ;
+    rdfs:label "Observation"@en ;
+    rdfs:comment "An act of carrying out an observation procedure to estimate or calculate a value of a property of a feature of interest."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cedricdcc/my-ontologies/test-ontology> .
+
+:Sensor a owl:Class ;
+    rdfs:label "Sensor"@en ;
+    rdfs:comment "A device, agent, or software component that implements a sensing procedure and produces observation results."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cedricdcc/my-ontologies/test-ontology> .
+
+:Sample a owl:Class ;
+    rdfs:label "Sample"@en ;
+    rdfs:comment "A physical or digital specimen representative of a feature of interest."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cedricdcc/my-ontologies/test-ontology> .
+
+:FeatureOfInterest a owl:Class ;
+    rdfs:label "Feature of Interest"@en ;
+    rdfs:comment "The entity whose property is being observed or sampled."@en ;
+    rdfs:isDefinedBy <https://w3id.org/cedricdcc/my-ontologies/test-ontology> .
+
+### Object Properties ###
+
+:madeBySensor a owl:ObjectProperty ;
+    rdfs:label "made by sensor"@en ;
+    rdfs:comment "Relates an observation to the sensor that produced it."@en ;
+    rdfs:domain :Observation ;
+    rdfs:range :Sensor ;
+    rdfs:isDefinedBy <https://w3id.org/cedricdcc/my-ontologies/test-ontology> .
+
+:hasSample a owl:ObjectProperty ;
+    rdfs:label "has sample"@en ;
+    rdfs:comment "Relates an observation to the sample on which it was performed."@en ;
+    rdfs:domain :Observation ;
+    rdfs:range :Sample ;
+    rdfs:isDefinedBy <https://w3id.org/cedricdcc/my-ontologies/test-ontology> .
+
+:hasFeatureOfInterest a owl:ObjectProperty ;
+    rdfs:label "has feature of interest"@en ;
+    rdfs:comment "Relates an observation to the target feature of interest."@en ;
+    rdfs:domain :Observation ;
+    rdfs:range :FeatureOfInterest ;
+    rdfs:isDefinedBy <https://w3id.org/cedricdcc/my-ontologies/test-ontology> .
+
+### Datatype Properties ###
+
+:hasNumericValue a owl:DatatypeProperty ;
+    rdfs:label "has numeric value"@en ;
+    rdfs:comment "The quantitative numeric measurement recorded by an observation."@en ;
+    rdfs:domain :Observation ;
+    rdfs:range xsd:double ;
+    rdfs:isDefinedBy <https://w3id.org/cedricdcc/my-ontologies/test-ontology> .
+
+:hasUnit a owl:DatatypeProperty ;
+    rdfs:label "has unit"@en ;
+    rdfs:comment "The unit of measurement associated with an observation value."@en ;
+    rdfs:domain :Observation ;
+    rdfs:range xsd:string ;
+    rdfs:isDefinedBy <https://w3id.org/cedricdcc/my-ontologies/test-ontology> .
+
+:resultTime a owl:DatatypeProperty ;
+    rdfs:label "result time"@en ;
+    rdfs:comment "The instant when the observation result became available."@en ;
+    rdfs:domain :Observation ;
+    rdfs:range xsd:dateTime ;
+    rdfs:isDefinedBy <https://w3id.org/cedricdcc/my-ontologies/test-ontology> .

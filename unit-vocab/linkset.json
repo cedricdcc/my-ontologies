@@ -1,0 +1,58 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab",
+      "latest-version": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0"
+        }
+      ],
+      "version-history": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/linkset.json",
+          "type": "application/linkset+json"
+        }
+      ],
+      "item": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0",
+          "title": "Measurement Units Vocabulary"
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/"
+        }
+      ],
+      "describedby": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/catalog.ttl",
+          "type": "text/turtle"
+        }
+      ],
+      "alternate": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.jsonld",
+          "type": "application/ld+json"
+        },
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.rdf",
+          "type": "application/rdf+xml"
+        },
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.html",
+          "type": "text/html"
+        },
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.ttl",
+          "type": "text/turtle"
+        }
+      ],
+      "profile": [
+        {
+          "href": "https://www.w3.org/2004/02/skos/core"
+        }
+      ]
+    }
+  ]
+}

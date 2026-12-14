@@ -1,0 +1,58 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://w3id.org/cedricdcc/my-ontologies/test-ontology",
+      "latest-version": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0"
+        }
+      ],
+      "version-history": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/test-ontology/linkset.json",
+          "type": "application/linkset+json"
+        }
+      ],
+      "item": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0",
+          "title": "Test Observation Ontology"
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/"
+        }
+      ],
+      "describedby": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/catalog.ttl",
+          "type": "text/turtle"
+        }
+      ],
+      "alternate": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0/test-ontology.jsonld",
+          "type": "application/ld+json"
+        },
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0/test-ontology.rdf",
+          "type": "application/rdf+xml"
+        },
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0/test-ontology.html",
+          "type": "text/html"
+        },
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0/test-ontology.ttl",
+          "type": "text/turtle"
+        }
+      ],
+      "profile": [
+        {
+          "href": "https://w3id.org/mod/profile/owl-ontology"
+        }
+      ]
+    }
+  ]
+}

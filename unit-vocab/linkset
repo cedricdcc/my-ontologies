@@ -1,0 +1,10 @@
+<https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0>; rel="latest-version"; anchor="https://w3id.org/cedricdcc/my-ontologies/unit-vocab",
+<https://w3id.org/cedricdcc/my-ontologies/unit-vocab/linkset.json>; rel="version-history"; anchor="https://w3id.org/cedricdcc/my-ontologies/unit-vocab"; type="application/linkset+json",
+<https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0>; rel="item"; anchor="https://w3id.org/cedricdcc/my-ontologies/unit-vocab"; title="Measurement Units Vocabulary",
+<https://w3id.org/cedricdcc/my-ontologies/>; rel="collection"; anchor="https://w3id.org/cedricdcc/my-ontologies/unit-vocab",
+<https://w3id.org/cedricdcc/my-ontologies/catalog.ttl>; rel="describedby"; anchor="https://w3id.org/cedricdcc/my-ontologies/unit-vocab"; type="text/turtle",
+<https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.jsonld>; rel="alternate"; anchor="https://w3id.org/cedricdcc/my-ontologies/unit-vocab"; type="application/ld+json",
+<https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.rdf>; rel="alternate"; anchor="https://w3id.org/cedricdcc/my-ontologies/unit-vocab"; type="application/rdf+xml",
+<https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.html>; rel="alternate"; anchor="https://w3id.org/cedricdcc/my-ontologies/unit-vocab"; type="text/html",
+<https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.ttl>; rel="alternate"; anchor="https://w3id.org/cedricdcc/my-ontologies/unit-vocab"; type="text/turtle",
+<https://www.w3.org/2004/02/skos/core>; rel="profile"; anchor="https://w3id.org/cedricdcc/my-ontologies/unit-vocab"

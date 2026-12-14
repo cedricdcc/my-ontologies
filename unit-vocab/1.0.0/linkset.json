@@ -1,0 +1,131 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0",
+      "alternate": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.jsonld",
+          "type": "application/ld+json"
+        },
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.rdf",
+          "type": "application/rdf+xml"
+        },
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.html",
+          "type": "text/html"
+        },
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.ttl",
+          "type": "text/turtle"
+        }
+      ],
+      "cite-as": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0"
+        }
+      ],
+      "describedby": [
+        {
+          "href": "https://cedricdcc.github.io/my-ontologies/unit-vocab/1.0.0/unit-vocab.html"
+        },
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/catalog.ttl",
+          "type": "text/turtle"
+        }
+      ],
+      "version-history": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/linkset.json",
+          "type": "application/linkset+json"
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/"
+        }
+      ],
+      "profile": [
+        {
+          "href": "https://www.w3.org/2004/02/skos/core"
+        }
+      ]
+    },
+    {
+      "anchor": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.jsonld",
+      "self": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0"
+        }
+      ],
+      "cite-as": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0"
+        }
+      ],
+      "linkset": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/linkset.json",
+          "type": "application/linkset+json"
+        }
+      ]
+    },
+    {
+      "anchor": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.rdf",
+      "self": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0"
+        }
+      ],
+      "cite-as": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0"
+        }
+      ],
+      "linkset": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/linkset.json",
+          "type": "application/linkset+json"
+        }
+      ]
+    },
+    {
+      "anchor": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.html",
+      "self": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0"
+        }
+      ],
+      "cite-as": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0"
+        }
+      ],
+      "linkset": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/linkset.json",
+          "type": "application/linkset+json"
+        }
+      ]
+    },
+    {
+      "anchor": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.ttl",
+      "self": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0"
+        }
+      ],
+      "cite-as": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0"
+        }
+      ],
+      "linkset": [
+        {
+          "href": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/linkset.json",
+          "type": "application/linkset+json"
+        }
+      ]
+    }
+  ]
+}

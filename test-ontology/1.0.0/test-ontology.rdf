@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dct="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/test-ontology#FeatureOfInterest">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Feature of Interest</rdfs:label>
+    <rdfs:comment xml:lang="en">The entity whose property is being observed or sampled.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/test-ontology">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0"/>
+    <owl:versionInfo>1.0.0</owl:versionInfo>
+    <dct:title xml:lang="en">Test Observation Ontology</dct:title>
+    <dct:description xml:lang="en">A minimal OWL 2 test ontology for validating the Radical Transparency Catalog GitHub Action.</dct:description>
+    <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-14</dct:created>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:creator rdf:resource="https://github.com/cedricdcc"/>
+    <dct:conformsTo rdf:resource="https://w3id.org/mod/profile/owl-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/test-ontology#madeBySensor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">made by sensor</rdfs:label>
+    <rdfs:comment xml:lang="en">Relates an observation to the sensor that produced it.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology#Observation"/>
+    <rdfs:range rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology#Sensor"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/test-ontology#hasFeatureOfInterest">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has feature of interest</rdfs:label>
+    <rdfs:comment xml:lang="en">Relates an observation to the target feature of interest.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology#Observation"/>
+    <rdfs:range rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology#FeatureOfInterest"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/test-ontology#Observation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Observation</rdfs:label>
+    <rdfs:comment xml:lang="en">An act of carrying out an observation procedure to estimate or calculate a value of a property of a feature of interest.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/test-ontology#hasNumericValue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">has numeric value</rdfs:label>
+    <rdfs:comment xml:lang="en">The quantitative numeric measurement recorded by an observation.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology#Observation"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/test-ontology#resultTime">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">result time</rdfs:label>
+    <rdfs:comment xml:lang="en">The instant when the observation result became available.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology#Observation"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/test-ontology#hasUnit">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">has unit</rdfs:label>
+    <rdfs:comment xml:lang="en">The unit of measurement associated with an observation value.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology#Observation"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/test-ontology#Sensor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Sensor</rdfs:label>
+    <rdfs:comment xml:lang="en">A device, agent, or software component that implements a sensing procedure and produces observation results.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/test-ontology#hasSample">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has sample</rdfs:label>
+    <rdfs:comment xml:lang="en">Relates an observation to the sample on which it was performed.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology#Observation"/>
+    <rdfs:range rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology#Sample"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/test-ontology#Sample">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Sample</rdfs:label>
+    <rdfs:comment xml:lang="en">A physical or digital specimen representative of a feature of interest.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology"/>
+  </rdf:Description>
+</rdf:RDF>

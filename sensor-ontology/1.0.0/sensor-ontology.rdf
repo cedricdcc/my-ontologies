@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dct="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology#hasCalibration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has calibration</rdfs:label>
+    <rdfs:comment xml:lang="en">Relates a deployment to a calibration record performed for that deployment.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology#Deployment"/>
+    <rdfs:range rdf:resource="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology#Calibration"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology#Deployment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Deployment</rdfs:label>
+    <rdfs:comment xml:lang="en">The operational placement of a sensor on a platform over a defined period.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology#hostedOn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">hosted on</rdfs:label>
+    <rdfs:comment xml:lang="en">Relates a deployment to the sensor platform hosting the instrument.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology#Deployment"/>
+    <rdfs:range rdf:resource="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology#SensorPlatform"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0"/>
+    <owl:versionInfo>1.0.0</owl:versionInfo>
+    <dct:title xml:lang="en">Sensor Deployment Ontology</dct:title>
+    <dct:description xml:lang="en">A minimal OWL 2 test ontology describing sensor platforms, deployments, and calibrations.</dct:description>
+    <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-14</dct:created>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:creator rdf:resource="https://github.com/cedricdcc"/>
+    <dct:conformsTo rdf:resource="https://w3id.org/mod/profile/owl-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology#calibrationDate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">calibration date</rdfs:label>
+    <rdfs:comment xml:lang="en">The calendar date when a calibration procedure was completed.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology#Calibration"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology#accuracyPercentage">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">accuracy percentage</rdfs:label>
+    <rdfs:comment xml:lang="en">The nominal accuracy percentage established by calibration.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology#Calibration"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology#SensorPlatform">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Sensor Platform</rdfs:label>
+    <rdfs:comment xml:lang="en">A physical or virtual structure that hosts one or more sensors during deployment.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology#Calibration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Calibration</rdfs:label>
+    <rdfs:comment xml:lang="en">A documented verification or adjustment of sensor measurement accuracy.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology"/>
+  </rdf:Description>
+</rdf:RDF>

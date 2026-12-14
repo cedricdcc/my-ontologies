@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Test Observation Ontology (1.0.0)</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 900px; margin: 2rem auto; padding: 0 1rem; line-height: 1.6; color: #1f2937; }
+    h1, h2 { color: #0f172a; }
+    code { background: #f1f5f9; padding: 0.15rem 0.35rem; border-radius: 4px; font-size: 0.92em; }
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0 2rem; }
+    th, td { text-align: left; border: 1px solid #cbd5e1; padding: 0.5rem 0.75rem; vertical-align: top; }
+    th { background: #f8fafc; }
+    dl { display: grid; grid-template-columns: max-content 1fr; gap: 0.35rem 1.25rem; }
+    dt { font-weight: 600; }
+    dd { margin: 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Test Observation Ontology</h1>
+      <p>A minimal OWL 2 test ontology for validating the Radical Transparency Catalog GitHub Action.</p>
+    </header>
+
+    <section>
+      <h2>Metadata</h2>
+      <dl>
+        <dt>Namespace IRI</dt>
+        <dd><code>https://w3id.org/cedricdcc/my-ontologies/test-ontology</code></dd>
+        <dt>Version IRI</dt>
+        <dd><code>https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0</code></dd>
+        <dt>Version</dt>
+        <dd><code>1.0.0</code></dd>
+        <dt>Created</dt>
+        <dd>2026-12-14</dd>
+        <dt>License</dt>
+        <dd><a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</a></dd>
+        <dt>Creator</dt>
+        <dd><a href="https://github.com/cedricdcc">https://github.com/cedricdcc</a></dd>
+        <dt>Serializations</dt>
+        <dd>
+          <a href="test-ontology.ttl">Turtle (<code>.ttl</code>)</a> |
+          <a href="test-ontology.jsonld">JSON-LD (<code>.jsonld</code>)</a> |
+          <a href="test-ontology.rdf">RDF/XML (<code>.rdf</code>)</a>
+        </dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Classes</h2>
+      <table>
+        <thead>
+          <tr><th>Term</th><th>IRI</th><th>Description</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Observation</strong></td>
+            <td><code>:Observation</code></td>
+            <td>An act of carrying out an observation procedure to estimate or calculate a value of a property of a feature of interest.</td>
+          </tr>
+          <tr>
+            <td><strong>Sensor</strong></td>
+            <td><code>:Sensor</code></td>
+            <td>A device, agent, or software component that implements a sensing procedure and produces observation results.</td>
+          </tr>
+          <tr>
+            <td><strong>Sample</strong></td>
+            <td><code>:Sample</code></td>
+            <td>A physical or digital specimen representative of a feature of interest.</td>
+          </tr>
+          <tr>
+            <td><strong>Feature of Interest</strong></td>
+            <td><code>:FeatureOfInterest</code></td>
+            <td>The entity whose property is being observed or sampled.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Object Properties</h2>
+      <table>
+        <thead>
+          <tr><th>Term</th><th>Domain</th><th>Range</th><th>Description</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>:madeBySensor</code></td>
+            <td><code>:Observation</code></td>
+            <td><code>:Sensor</code></td>
+            <td>Relates an observation to the sensor that produced it.</td>
+          </tr>
+          <tr>
+            <td><code>:hasSample</code></td>
+            <td><code>:Observation</code></td>
+            <td><code>:Sample</code></td>
+            <td>Relates an observation to the sample on which it was performed.</td>
+          </tr>
+          <tr>
+            <td><code>:hasFeatureOfInterest</code></td>
+            <td><code>:Observation</code></td>
+            <td><code>:FeatureOfInterest</code></td>
+            <td>Relates an observation to the target feature of interest.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Datatype Properties</h2>
+      <table>
+        <thead>
+          <tr><th>Term</th><th>Domain</th><th>Range</th><th>Description</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>:hasNumericValue</code></td>
+            <td><code>:Observation</code></td>
+            <td><code>xsd:double</code></td>
+            <td>The quantitative numeric measurement recorded by an observation.</td>
+          </tr>
+          <tr>
+            <td><code>:hasUnit</code></td>
+            <td><code>:Observation</code></td>
+            <td><code>xsd:string</code></td>
+            <td>The unit of measurement associated with an observation value.</td>
+          </tr>
+          <tr>
+            <td><code>:resultTime</code></td>
+            <td><code>:Observation</code></td>
+            <td><code>xsd:dateTime</code></td>
+            <td>The instant when the observation result became available.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>

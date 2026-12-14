@@ -1,0 +1,11 @@
+<https://w3id.org/cedricdcc/my-ontologies/sensor-ontology>; rel="item"; anchor="https://w3id.org/cedricdcc/my-ontologies/"; title="Sensor Deployment Ontology",
+<https://w3id.org/cedricdcc/my-ontologies/test-ontology>; rel="item"; anchor="https://w3id.org/cedricdcc/my-ontologies/"; title="Test Observation Ontology",
+<https://w3id.org/cedricdcc/my-ontologies/unit-vocab>; rel="item"; anchor="https://w3id.org/cedricdcc/my-ontologies/"; title="Measurement Units Vocabulary",
+<https://w3id.org/cedricdcc/my-ontologies/catalog.ttl>; rel="describedby"; anchor="https://w3id.org/cedricdcc/my-ontologies/"; type="text/turtle",
+<https://w3id.org/cedricdcc/my-ontologies/catalog.jsonld>; rel="describedby"; anchor="https://w3id.org/cedricdcc/my-ontologies/"; type="application/ld+json",
+<https://w3id.org/cedricdcc/my-ontologies/catalog.rdf>; rel="describedby"; anchor="https://w3id.org/cedricdcc/my-ontologies/"; type="application/rdf+xml",
+<https://w3id.org/cedricdcc/my-ontologies/catalog.html>; rel="alternate"; anchor="https://w3id.org/cedricdcc/my-ontologies/"; type="text/html",
+<https://w3id.org/cedricdcc/my-ontologies/catalog.ttl>; rel="alternate"; anchor="https://w3id.org/cedricdcc/my-ontologies/"; type="text/turtle",
+<https://w3id.org/cedricdcc/my-ontologies/catalog.jsonld>; rel="alternate"; anchor="https://w3id.org/cedricdcc/my-ontologies/"; type="application/ld+json",
+<https://w3id.org/cedricdcc/my-ontologies/catalog.rdf>; rel="alternate"; anchor="https://w3id.org/cedricdcc/my-ontologies/"; type="application/rdf+xml",
+<https://w3id.org/cedricdcc/my-ontologies/.well-known/api-catalog>; rel="api-catalog"; anchor="https://w3id.org/cedricdcc/my-ontologies/"; type="application/linkset+json"

@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:rs="http://www.openarchives.org/rs/terms/">
+  <rs:md capability="resourcelist" />
+  <url>
+    <loc>https://w3id.org/cedricdcc/my-ontologies/</loc>
+    <lastmod>2026-12-14T16:40:13Z</lastmod>
+    <rs:ln rel="linkset" href="https://w3id.org/cedricdcc/my-ontologies/collection.linkset.json" type="application/linkset+json" />
+    <rs:ln rel="describedby" href="https://w3id.org/cedricdcc/my-ontologies/catalog.ttl" type="text/turtle" />
+    <rs:ln rel="api-catalog" href="https://w3id.org/cedricdcc/my-ontologies/.well-known/api-catalog" type="application/linkset+json" />
+  </url>
+  <url>
+    <loc>https://w3id.org/cedricdcc/my-ontologies/catalog</loc>
+    <lastmod>2026-12-14T16:40:13Z</lastmod>
+    <rs:ln rel="profile" href="https://www.w3.org/TR/vocab-dcat-3/" />
+    <rs:ln rel="alternate" href="https://w3id.org/cedricdcc/my-ontologies/catalog.ttl" type="text/turtle" />
+    <rs:ln rel="alternate" href="https://w3id.org/cedricdcc/my-ontologies/catalog.jsonld" type="application/ld+json" />
+    <rs:ln rel="alternate" href="https://w3id.org/cedricdcc/my-ontologies/catalog.rdf" type="application/rdf+xml" />
+    <rs:ln rel="alternate" href="https://w3id.org/cedricdcc/my-ontologies/catalog.html" type="text/html" />
+  </url>
+  <url>
+    <loc>https://w3id.org/cedricdcc/my-ontologies/sensor-ontology</loc>
+    <lastmod>2026-12-14T16:40:13Z</lastmod>
+    <rs:ln rel="linkset" href="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/linkset.json" type="application/linkset+json" />
+    <rs:ln rel="profile" href="https://w3id.org/mod/profile/owl-ontology" />
+  </url>
+  <url>
+    <loc>https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0</loc>
+    <lastmod>2026-12-14T16:40:13Z</lastmod>
+    <rs:ln rel="linkset" href="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/linkset.json" type="application/linkset+json" />
+    <rs:ln rel="profile" href="https://w3id.org/mod/profile/owl-ontology" />
+  </url>
+  <url>
+    <loc>https://w3id.org/cedricdcc/my-ontologies/test-ontology</loc>
+    <lastmod>2026-12-14T16:40:13Z</lastmod>
+    <rs:ln rel="linkset" href="https://w3id.org/cedricdcc/my-ontologies/test-ontology/linkset.json" type="application/linkset+json" />
+    <rs:ln rel="profile" href="https://w3id.org/mod/profile/owl-ontology" />
+  </url>
+  <url>
+    <loc>https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0</loc>
+    <lastmod>2026-12-14T16:40:13Z</lastmod>
+    <rs:ln rel="linkset" href="https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0/linkset.json" type="application/linkset+json" />
+    <rs:ln rel="profile" href="https://w3id.org/mod/profile/owl-ontology" />
+  </url>
+  <url>
+    <loc>https://w3id.org/cedricdcc/my-ontologies/unit-vocab</loc>
+    <lastmod>2026-12-14T16:40:13Z</lastmod>
+    <rs:ln rel="linkset" href="https://w3id.org/cedricdcc/my-ontologies/unit-vocab/linkset.json" type="application/linkset+json" />
+    <rs:ln rel="profile" href="https://www.w3.org/2004/02/skos/core" />
+  </url>
+  <url>
+    <loc>https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0</loc>
+    <lastmod>2026-12-14T16:40:13Z</lastmod>
+    <rs:ln rel="linkset" href="https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/linkset.json" type="application/linkset+json" />
+    <rs:ln rel="profile" href="https://www.w3.org/2004/02/skos/core" />
+  </url>
+</urlset>

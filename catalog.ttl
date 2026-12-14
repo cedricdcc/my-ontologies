@@ -1,0 +1,174 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cedricdcc/my-ontologies/catalog> a dcat:Catalog ;
+    dct:conformsTo <https://www.w3.org/TR/vocab-dcat-3/> ;
+    dct:description "Test semantic artefact catalog built with the Radical Transparency Catalog GitHub Action." ;
+    dct:modified "2026-12-14T16:40:13+00:00"^^xsd:dateTime ;
+    dct:title "My Test Ontologies" ;
+    dcat:dataset <https://w3id.org/cedricdcc/my-ontologies/sensor-ontology>,
+        <https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0>,
+        <https://w3id.org/cedricdcc/my-ontologies/test-ontology>,
+        <https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0>,
+        <https://w3id.org/cedricdcc/my-ontologies/unit-vocab>,
+        <https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0> .
+
+<https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0#dist-1> a dcat:Distribution ;
+    dct:format "application/ld+json" ;
+    dcat:accessURL <https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/sensor-ontology.jsonld> ;
+    dcat:downloadURL <https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/sensor-ontology.jsonld> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/ld+json> .
+
+<https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0#dist-2> a dcat:Distribution ;
+    dct:format "application/rdf+xml" ;
+    dcat:accessURL <https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/sensor-ontology.rdf> ;
+    dcat:downloadURL <https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/sensor-ontology.rdf> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/rdf+xml> .
+
+<https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0#dist-3> a dcat:Distribution ;
+    dct:format "text/html" ;
+    dcat:accessURL <https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/sensor-ontology.html> ;
+    dcat:downloadURL <https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/sensor-ontology.html> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/html> .
+
+<https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0#dist-4> a dcat:Distribution ;
+    dct:format "text/turtle" ;
+    dcat:accessURL <https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/sensor-ontology.ttl> ;
+    dcat:downloadURL <https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/sensor-ontology.ttl> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
+<https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0#dist-5> a dcat:Distribution ;
+    dct:format "application/linkset+json" ;
+    dcat:accessURL <https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/linkset.json> ;
+    dcat:downloadURL <https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/linkset.json> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/linkset+json> .
+
+<https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0#dist-1> a dcat:Distribution ;
+    dct:format "application/ld+json" ;
+    dcat:accessURL <https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0/test-ontology.jsonld> ;
+    dcat:downloadURL <https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0/test-ontology.jsonld> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/ld+json> .
+
+<https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0#dist-2> a dcat:Distribution ;
+    dct:format "application/rdf+xml" ;
+    dcat:accessURL <https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0/test-ontology.rdf> ;
+    dcat:downloadURL <https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0/test-ontology.rdf> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/rdf+xml> .
+
+<https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0#dist-3> a dcat:Distribution ;
+    dct:format "text/html" ;
+    dcat:accessURL <https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0/test-ontology.html> ;
+    dcat:downloadURL <https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0/test-ontology.html> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/html> .
+
+<https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0#dist-4> a dcat:Distribution ;
+    dct:format "text/turtle" ;
+    dcat:accessURL <https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0/test-ontology.ttl> ;
+    dcat:downloadURL <https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0/test-ontology.ttl> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
+<https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0#dist-5> a dcat:Distribution ;
+    dct:format "application/linkset+json" ;
+    dcat:accessURL <https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0/linkset.json> ;
+    dcat:downloadURL <https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0/linkset.json> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/linkset+json> .
+
+<https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0#dist-1> a dcat:Distribution ;
+    dct:format "application/ld+json" ;
+    dcat:accessURL <https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.jsonld> ;
+    dcat:downloadURL <https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.jsonld> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/ld+json> .
+
+<https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0#dist-2> a dcat:Distribution ;
+    dct:format "application/rdf+xml" ;
+    dcat:accessURL <https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.rdf> ;
+    dcat:downloadURL <https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.rdf> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/rdf+xml> .
+
+<https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0#dist-3> a dcat:Distribution ;
+    dct:format "text/html" ;
+    dcat:accessURL <https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.html> ;
+    dcat:downloadURL <https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.html> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/html> .
+
+<https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0#dist-4> a dcat:Distribution ;
+    dct:format "text/turtle" ;
+    dcat:accessURL <https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.ttl> ;
+    dcat:downloadURL <https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.ttl> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
+<https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0#dist-5> a dcat:Distribution ;
+    dct:format "application/linkset+json" ;
+    dcat:accessURL <https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/linkset.json> ;
+    dcat:downloadURL <https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/linkset.json> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/linkset+json> .
+
+<https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0> a owl:Ontology,
+        dcat:Dataset ;
+    dct:conformsTo <https://w3id.org/mod/profile/owl-ontology> ;
+    dct:creator <https://github.com/cedricdcc> ;
+    dct:description "A minimal OWL 2 test ontology describing sensor platforms, deployments, and calibrations." ;
+    dct:isVersionOf <https://w3id.org/cedricdcc/my-ontologies/sensor-ontology> ;
+    dct:issued "2026-12-14T16:40:13+00:00"^^xsd:dateTime ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "Sensor Deployment Ontology" ;
+    dcat:distribution <https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0#dist-1>,
+        <https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0#dist-2>,
+        <https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0#dist-3>,
+        <https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0#dist-4>,
+        <https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0#dist-5> ;
+    dcat:inSeries <https://w3id.org/cedricdcc/my-ontologies/sensor-ontology> ;
+    dcat:version "1.0.0" .
+
+<https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0> a owl:Ontology,
+        dcat:Dataset ;
+    dct:conformsTo <https://w3id.org/mod/profile/owl-ontology> ;
+    dct:creator <https://github.com/cedricdcc> ;
+    dct:description "A minimal OWL 2 test ontology for validating the Radical Transparency Catalog GitHub Action." ;
+    dct:isVersionOf <https://w3id.org/cedricdcc/my-ontologies/test-ontology> ;
+    dct:issued "2026-12-14T16:40:13+00:00"^^xsd:dateTime ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "Test Observation Ontology" ;
+    dcat:distribution <https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0#dist-1>,
+        <https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0#dist-2>,
+        <https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0#dist-3>,
+        <https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0#dist-4>,
+        <https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0#dist-5> ;
+    dcat:inSeries <https://w3id.org/cedricdcc/my-ontologies/test-ontology> ;
+    dcat:version "1.0.0" .
+
+<https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0> a skos:ConceptScheme,
+        dcat:Dataset ;
+    dct:conformsTo <https://www.w3.org/2004/02/skos/core> ;
+    dct:creator <https://github.com/cedricdcc> ;
+    dct:description "A minimal SKOS controlled vocabulary of measurement units serialized in RDF/XML." ;
+    dct:isVersionOf <https://w3id.org/cedricdcc/my-ontologies/unit-vocab> ;
+    dct:issued "2026-12-14T16:40:13+00:00"^^xsd:dateTime ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "Measurement Units Vocabulary" ;
+    dcat:distribution <https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0#dist-1>,
+        <https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0#dist-2>,
+        <https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0#dist-3>,
+        <https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0#dist-4>,
+        <https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0#dist-5> ;
+    dcat:inSeries <https://w3id.org/cedricdcc/my-ontologies/unit-vocab> ;
+    dcat:version "1.0.0" .
+
+<https://w3id.org/cedricdcc/my-ontologies/sensor-ontology> a dcat:DatasetSeries ;
+    dct:description "A minimal OWL 2 test ontology describing sensor platforms, deployments, and calibrations." ;
+    dct:title "Sensor Deployment Ontology" ;
+    dcat:last <https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0> .
+
+<https://w3id.org/cedricdcc/my-ontologies/test-ontology> a dcat:DatasetSeries ;
+    dct:description "A minimal OWL 2 test ontology for validating the Radical Transparency Catalog GitHub Action." ;
+    dct:title "Test Observation Ontology" ;
+    dcat:last <https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0> .
+
+<https://w3id.org/cedricdcc/my-ontologies/unit-vocab> a dcat:DatasetSeries ;
+    dct:description "A minimal SKOS controlled vocabulary of measurement units serialized in RDF/XML." ;
+    dct:title "Measurement Units Vocabulary" ;
+    dcat:last <https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0> .
+

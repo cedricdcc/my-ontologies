@@ -1,0 +1,712 @@
+[
+  {
+    "@id": "https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0#dist-4",
+    "@type": [
+      "http://www.w3.org/ns/dcat#Distribution"
+    ],
+    "http://purl.org/dc/terms/format": [
+      {
+        "@value": "text/turtle"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#accessURL": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0/test-ontology.ttl"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#downloadURL": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0/test-ontology.ttl"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#mediaType": [
+      {
+        "@id": "https://www.iana.org/assignments/media-types/text/turtle"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0#dist-1",
+    "@type": [
+      "http://www.w3.org/ns/dcat#Distribution"
+    ],
+    "http://purl.org/dc/terms/format": [
+      {
+        "@value": "application/ld+json"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#accessURL": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.jsonld"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#downloadURL": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.jsonld"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#mediaType": [
+      {
+        "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0#dist-2",
+    "@type": [
+      "http://www.w3.org/ns/dcat#Distribution"
+    ],
+    "http://purl.org/dc/terms/format": [
+      {
+        "@value": "application/rdf+xml"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#accessURL": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/sensor-ontology.rdf"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#downloadURL": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/sensor-ontology.rdf"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#mediaType": [
+      {
+        "@id": "https://www.iana.org/assignments/media-types/application/rdf+xml"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0#dist-4",
+    "@type": [
+      "http://www.w3.org/ns/dcat#Distribution"
+    ],
+    "http://purl.org/dc/terms/format": [
+      {
+        "@value": "text/turtle"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#accessURL": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/sensor-ontology.ttl"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#downloadURL": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/sensor-ontology.ttl"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#mediaType": [
+      {
+        "@id": "https://www.iana.org/assignments/media-types/text/turtle"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0#dist-3",
+    "@type": [
+      "http://www.w3.org/ns/dcat#Distribution"
+    ],
+    "http://purl.org/dc/terms/format": [
+      {
+        "@value": "text/html"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#accessURL": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.html"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#downloadURL": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.html"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#mediaType": [
+      {
+        "@id": "https://www.iana.org/assignments/media-types/text/html"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0#dist-2",
+    "@type": [
+      "http://www.w3.org/ns/dcat#Distribution"
+    ],
+    "http://purl.org/dc/terms/format": [
+      {
+        "@value": "application/rdf+xml"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#accessURL": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.rdf"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#downloadURL": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.rdf"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#mediaType": [
+      {
+        "@id": "https://www.iana.org/assignments/media-types/application/rdf+xml"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology",
+    "@type": [
+      "http://www.w3.org/ns/dcat#DatasetSeries"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@value": "A minimal OWL 2 test ontology describing sensor platforms, deployments, and calibrations."
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Sensor Deployment Ontology"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#last": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab",
+    "@type": [
+      "http://www.w3.org/ns/dcat#DatasetSeries"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@value": "A minimal SKOS controlled vocabulary of measurement units serialized in RDF/XML."
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Measurement Units Vocabulary"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#last": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0",
+    "@type": [
+      "http://www.w3.org/ns/dcat#Dataset",
+      "http://www.w3.org/2002/07/owl#Ontology"
+    ],
+    "http://purl.org/dc/terms/conformsTo": [
+      {
+        "@id": "https://w3id.org/mod/profile/owl-ontology"
+      }
+    ],
+    "http://purl.org/dc/terms/creator": [
+      {
+        "@id": "https://github.com/cedricdcc"
+      }
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@value": "A minimal OWL 2 test ontology for validating the Radical Transparency Catalog GitHub Action."
+      }
+    ],
+    "http://purl.org/dc/terms/isVersionOf": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/test-ontology"
+      }
+    ],
+    "http://purl.org/dc/terms/issued": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#dateTime",
+        "@value": "2026-12-14T16:40:13+00:00"
+      }
+    ],
+    "http://purl.org/dc/terms/license": [
+      {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Test Observation Ontology"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#distribution": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0#dist-1"
+      },
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0#dist-2"
+      },
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0#dist-3"
+      },
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0#dist-4"
+      },
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0#dist-5"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#inSeries": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/test-ontology"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#version": [
+      {
+        "@value": "1.0.0"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0",
+    "@type": [
+      "http://www.w3.org/ns/dcat#Dataset",
+      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+    ],
+    "http://purl.org/dc/terms/conformsTo": [
+      {
+        "@id": "https://www.w3.org/2004/02/skos/core"
+      }
+    ],
+    "http://purl.org/dc/terms/creator": [
+      {
+        "@id": "https://github.com/cedricdcc"
+      }
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@value": "A minimal SKOS controlled vocabulary of measurement units serialized in RDF/XML."
+      }
+    ],
+    "http://purl.org/dc/terms/isVersionOf": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab"
+      }
+    ],
+    "http://purl.org/dc/terms/issued": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#dateTime",
+        "@value": "2026-12-14T16:40:13+00:00"
+      }
+    ],
+    "http://purl.org/dc/terms/license": [
+      {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Measurement Units Vocabulary"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#distribution": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0#dist-1"
+      },
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0#dist-2"
+      },
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0#dist-3"
+      },
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0#dist-4"
+      },
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0#dist-5"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#inSeries": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#version": [
+      {
+        "@value": "1.0.0"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0#dist-1",
+    "@type": [
+      "http://www.w3.org/ns/dcat#Distribution"
+    ],
+    "http://purl.org/dc/terms/format": [
+      {
+        "@value": "application/ld+json"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#accessURL": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0/test-ontology.jsonld"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#downloadURL": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0/test-ontology.jsonld"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#mediaType": [
+      {
+        "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0#dist-1",
+    "@type": [
+      "http://www.w3.org/ns/dcat#Distribution"
+    ],
+    "http://purl.org/dc/terms/format": [
+      {
+        "@value": "application/ld+json"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#accessURL": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/sensor-ontology.jsonld"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#downloadURL": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/sensor-ontology.jsonld"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#mediaType": [
+      {
+        "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0#dist-4",
+    "@type": [
+      "http://www.w3.org/ns/dcat#Distribution"
+    ],
+    "http://purl.org/dc/terms/format": [
+      {
+        "@value": "text/turtle"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#accessURL": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.ttl"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#downloadURL": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.ttl"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#mediaType": [
+      {
+        "@id": "https://www.iana.org/assignments/media-types/text/turtle"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0",
+    "@type": [
+      "http://www.w3.org/ns/dcat#Dataset",
+      "http://www.w3.org/2002/07/owl#Ontology"
+    ],
+    "http://purl.org/dc/terms/conformsTo": [
+      {
+        "@id": "https://w3id.org/mod/profile/owl-ontology"
+      }
+    ],
+    "http://purl.org/dc/terms/creator": [
+      {
+        "@id": "https://github.com/cedricdcc"
+      }
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@value": "A minimal OWL 2 test ontology describing sensor platforms, deployments, and calibrations."
+      }
+    ],
+    "http://purl.org/dc/terms/isVersionOf": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology"
+      }
+    ],
+    "http://purl.org/dc/terms/issued": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#dateTime",
+        "@value": "2026-12-14T16:40:13+00:00"
+      }
+    ],
+    "http://purl.org/dc/terms/license": [
+      {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Sensor Deployment Ontology"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#distribution": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0#dist-1"
+      },
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0#dist-2"
+      },
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0#dist-3"
+      },
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0#dist-4"
+      },
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0#dist-5"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#inSeries": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#version": [
+      {
+        "@value": "1.0.0"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cedricdcc/my-ontologies/catalog",
+    "@type": [
+      "http://www.w3.org/ns/dcat#Catalog"
+    ],
+    "http://purl.org/dc/terms/conformsTo": [
+      {
+        "@id": "https://www.w3.org/TR/vocab-dcat-3/"
+      }
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@value": "Test semantic artefact catalog built with the Radical Transparency Catalog GitHub Action."
+      }
+    ],
+    "http://purl.org/dc/terms/modified": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#dateTime",
+        "@value": "2026-12-14T16:40:13+00:00"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "My Test Ontologies"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#dataset": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology"
+      },
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0"
+      },
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/test-ontology"
+      },
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0"
+      },
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab"
+      },
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0#dist-5",
+    "@type": [
+      "http://www.w3.org/ns/dcat#Distribution"
+    ],
+    "http://purl.org/dc/terms/format": [
+      {
+        "@value": "application/linkset+json"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#accessURL": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/linkset.json"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#downloadURL": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/linkset.json"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#mediaType": [
+      {
+        "@id": "https://www.iana.org/assignments/media-types/application/linkset+json"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0#dist-5",
+    "@type": [
+      "http://www.w3.org/ns/dcat#Distribution"
+    ],
+    "http://purl.org/dc/terms/format": [
+      {
+        "@value": "application/linkset+json"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#accessURL": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/linkset.json"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#downloadURL": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/linkset.json"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#mediaType": [
+      {
+        "@id": "https://www.iana.org/assignments/media-types/application/linkset+json"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0#dist-3",
+    "@type": [
+      "http://www.w3.org/ns/dcat#Distribution"
+    ],
+    "http://purl.org/dc/terms/format": [
+      {
+        "@value": "text/html"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#accessURL": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/sensor-ontology.html"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#downloadURL": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/sensor-ontology.html"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#mediaType": [
+      {
+        "@id": "https://www.iana.org/assignments/media-types/text/html"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0#dist-3",
+    "@type": [
+      "http://www.w3.org/ns/dcat#Distribution"
+    ],
+    "http://purl.org/dc/terms/format": [
+      {
+        "@value": "text/html"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#accessURL": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0/test-ontology.html"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#downloadURL": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0/test-ontology.html"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#mediaType": [
+      {
+        "@id": "https://www.iana.org/assignments/media-types/text/html"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0#dist-5",
+    "@type": [
+      "http://www.w3.org/ns/dcat#Distribution"
+    ],
+    "http://purl.org/dc/terms/format": [
+      {
+        "@value": "application/linkset+json"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#accessURL": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0/linkset.json"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#downloadURL": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0/linkset.json"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#mediaType": [
+      {
+        "@id": "https://www.iana.org/assignments/media-types/application/linkset+json"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cedricdcc/my-ontologies/test-ontology",
+    "@type": [
+      "http://www.w3.org/ns/dcat#DatasetSeries"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@value": "A minimal OWL 2 test ontology for validating the Radical Transparency Catalog GitHub Action."
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Test Observation Ontology"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#last": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0#dist-2",
+    "@type": [
+      "http://www.w3.org/ns/dcat#Distribution"
+    ],
+    "http://purl.org/dc/terms/format": [
+      {
+        "@value": "application/rdf+xml"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#accessURL": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0/test-ontology.rdf"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#downloadURL": [
+      {
+        "@id": "https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0/test-ontology.rdf"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#mediaType": [
+      {
+        "@id": "https://www.iana.org/assignments/media-types/application/rdf+xml"
+      }
+    ]
+  }
+]

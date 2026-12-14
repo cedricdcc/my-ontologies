@@ -1,0 +1,34 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://w3id.org/cedricdcc/my-ontologies/unit-vocab#DegreeCelsius> a skos:Concept ;
+    skos:definition "A derived SI unit of temperature on the Celsius scale."@en ;
+    skos:inScheme <https://w3id.org/cedricdcc/my-ontologies/unit-vocab> ;
+    skos:notation "degC" ;
+    skos:prefLabel "degree Celsius"@en ;
+    skos:topConceptOf <https://w3id.org/cedricdcc/my-ontologies/unit-vocab> .
+
+<https://w3id.org/cedricdcc/my-ontologies/unit-vocab#Meter> a skos:Concept ;
+    skos:definition "The SI base unit of length."@en ;
+    skos:inScheme <https://w3id.org/cedricdcc/my-ontologies/unit-vocab> ;
+    skos:notation "m" ;
+    skos:prefLabel "meter"@en ;
+    skos:topConceptOf <https://w3id.org/cedricdcc/my-ontologies/unit-vocab> .
+
+<https://w3id.org/cedricdcc/my-ontologies/unit-vocab#Second> a skos:Concept ;
+    skos:definition "The SI base unit of time."@en ;
+    skos:inScheme <https://w3id.org/cedricdcc/my-ontologies/unit-vocab> ;
+    skos:notation "s" ;
+    skos:prefLabel "second"@en ;
+    skos:topConceptOf <https://w3id.org/cedricdcc/my-ontologies/unit-vocab> .
+
+<https://w3id.org/cedricdcc/my-ontologies/unit-vocab> a skos:ConceptScheme ;
+    dcterms:creator <https://github.com/cedricdcc> ;
+    dcterms:description "A minimal SKOS controlled vocabulary of measurement units serialized in RDF/XML."@en ;
+    dcterms:hasVersion "1.0.0" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Measurement Units Vocabulary"@en ;
+    skos:hasTopConcept <https://w3id.org/cedricdcc/my-ontologies/unit-vocab#DegreeCelsius>,
+        <https://w3id.org/cedricdcc/my-ontologies/unit-vocab#Meter>,
+        <https://w3id.org/cedricdcc/my-ontologies/unit-vocab#Second> .
+

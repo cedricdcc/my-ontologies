@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dcat="http://www.w3.org/ns/dcat#"
+   xmlns:dct="http://purl.org/dc/terms/"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <dcat:inSeries rdf:resource="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology"/>
+    <dct:isVersionOf rdf:resource="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology"/>
+    <dcat:version>1.0.0</dcat:version>
+    <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-14T16:40:13+00:00</dct:issued>
+    <dct:title>Sensor Deployment Ontology</dct:title>
+    <dct:description>A minimal OWL 2 test ontology describing sensor platforms, deployments, and calibrations.</dct:description>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:creator rdf:resource="https://github.com/cedricdcc"/>
+    <dct:conformsTo rdf:resource="https://w3id.org/mod/profile/owl-ontology"/>
+    <dcat:distribution rdf:resource="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0#dist-1"/>
+    <dcat:distribution rdf:resource="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0#dist-2"/>
+    <dcat:distribution rdf:resource="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0#dist-3"/>
+    <dcat:distribution rdf:resource="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0#dist-4"/>
+    <dcat:distribution rdf:resource="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0#dist-5"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/test-ontology">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#DatasetSeries"/>
+    <dct:title>Test Observation Ontology</dct:title>
+    <dct:description>A minimal OWL 2 test ontology for validating the Radical Transparency Catalog GitHub Action.</dct:description>
+    <dcat:last rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0#dist-4">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dcat:accessURL rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0/test-ontology.ttl"/>
+    <dcat:downloadURL rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0/test-ontology.ttl"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/text/turtle"/>
+    <dct:format>text/turtle</dct:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0#dist-3">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dcat:accessURL rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0/test-ontology.html"/>
+    <dcat:downloadURL rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0/test-ontology.html"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/text/html"/>
+    <dct:format>text/html</dct:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0#dist-3">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dcat:accessURL rdf:resource="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/sensor-ontology.html"/>
+    <dcat:downloadURL rdf:resource="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/sensor-ontology.html"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/text/html"/>
+    <dct:format>text/html</dct:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0#dist-2">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dcat:accessURL rdf:resource="https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.rdf"/>
+    <dcat:downloadURL rdf:resource="https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.rdf"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/rdf+xml"/>
+    <dct:format>application/rdf+xml</dct:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <dcat:inSeries rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology"/>
+    <dct:isVersionOf rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology"/>
+    <dcat:version>1.0.0</dcat:version>
+    <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-14T16:40:13+00:00</dct:issued>
+    <dct:title>Test Observation Ontology</dct:title>
+    <dct:description>A minimal OWL 2 test ontology for validating the Radical Transparency Catalog GitHub Action.</dct:description>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:creator rdf:resource="https://github.com/cedricdcc"/>
+    <dct:conformsTo rdf:resource="https://w3id.org/mod/profile/owl-ontology"/>
+    <dcat:distribution rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0#dist-1"/>
+    <dcat:distribution rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0#dist-2"/>
+    <dcat:distribution rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0#dist-3"/>
+    <dcat:distribution rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0#dist-4"/>
+    <dcat:distribution rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0#dist-5"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0#dist-5">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dcat:accessURL rdf:resource="https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/linkset.json"/>
+    <dcat:downloadURL rdf:resource="https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/linkset.json"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/linkset+json"/>
+    <dct:format>application/linkset+json</dct:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <dcat:inSeries rdf:resource="https://w3id.org/cedricdcc/my-ontologies/unit-vocab"/>
+    <dct:isVersionOf rdf:resource="https://w3id.org/cedricdcc/my-ontologies/unit-vocab"/>
+    <dcat:version>1.0.0</dcat:version>
+    <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-14T16:40:13+00:00</dct:issued>
+    <dct:title>Measurement Units Vocabulary</dct:title>
+    <dct:description>A minimal SKOS controlled vocabulary of measurement units serialized in RDF/XML.</dct:description>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:creator rdf:resource="https://github.com/cedricdcc"/>
+    <dct:conformsTo rdf:resource="https://www.w3.org/2004/02/skos/core"/>
+    <dcat:distribution rdf:resource="https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0#dist-1"/>
+    <dcat:distribution rdf:resource="https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0#dist-2"/>
+    <dcat:distribution rdf:resource="https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0#dist-3"/>
+    <dcat:distribution rdf:resource="https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0#dist-4"/>
+    <dcat:distribution rdf:resource="https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0#dist-5"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0#dist-1">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dcat:accessURL rdf:resource="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/sensor-ontology.jsonld"/>
+    <dcat:downloadURL rdf:resource="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/sensor-ontology.jsonld"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/ld+json"/>
+    <dct:format>application/ld+json</dct:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0#dist-4">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dcat:accessURL rdf:resource="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/sensor-ontology.ttl"/>
+    <dcat:downloadURL rdf:resource="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/sensor-ontology.ttl"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/text/turtle"/>
+    <dct:format>text/turtle</dct:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0#dist-2">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dcat:accessURL rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0/test-ontology.rdf"/>
+    <dcat:downloadURL rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0/test-ontology.rdf"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/rdf+xml"/>
+    <dct:format>application/rdf+xml</dct:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0#dist-3">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dcat:accessURL rdf:resource="https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.html"/>
+    <dcat:downloadURL rdf:resource="https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.html"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/text/html"/>
+    <dct:format>text/html</dct:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/unit-vocab">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#DatasetSeries"/>
+    <dct:title>Measurement Units Vocabulary</dct:title>
+    <dct:description>A minimal SKOS controlled vocabulary of measurement units serialized in RDF/XML.</dct:description>
+    <dcat:last rdf:resource="https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#DatasetSeries"/>
+    <dct:title>Sensor Deployment Ontology</dct:title>
+    <dct:description>A minimal OWL 2 test ontology describing sensor platforms, deployments, and calibrations.</dct:description>
+    <dcat:last rdf:resource="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0#dist-1">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dcat:accessURL rdf:resource="https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.jsonld"/>
+    <dcat:downloadURL rdf:resource="https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.jsonld"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/ld+json"/>
+    <dct:format>application/ld+json</dct:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/catalog">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Catalog"/>
+    <dct:title>My Test Ontologies</dct:title>
+    <dct:description>Test semantic artefact catalog built with the Radical Transparency Catalog GitHub Action.</dct:description>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-14T16:40:13+00:00</dct:modified>
+    <dct:conformsTo rdf:resource="https://www.w3.org/TR/vocab-dcat-3/"/>
+    <dcat:dataset rdf:resource="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology"/>
+    <dcat:dataset rdf:resource="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0"/>
+    <dcat:dataset rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology"/>
+    <dcat:dataset rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0"/>
+    <dcat:dataset rdf:resource="https://w3id.org/cedricdcc/my-ontologies/unit-vocab"/>
+    <dcat:dataset rdf:resource="https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0#dist-5">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dcat:accessURL rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0/linkset.json"/>
+    <dcat:downloadURL rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0/linkset.json"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/linkset+json"/>
+    <dct:format>application/linkset+json</dct:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0#dist-4">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dcat:accessURL rdf:resource="https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.ttl"/>
+    <dcat:downloadURL rdf:resource="https://w3id.org/cedricdcc/my-ontologies/unit-vocab/1.0.0/unit-vocab.ttl"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/text/turtle"/>
+    <dct:format>text/turtle</dct:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0#dist-5">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dcat:accessURL rdf:resource="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/linkset.json"/>
+    <dcat:downloadURL rdf:resource="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/linkset.json"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/linkset+json"/>
+    <dct:format>application/linkset+json</dct:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0#dist-1">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dcat:accessURL rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0/test-ontology.jsonld"/>
+    <dcat:downloadURL rdf:resource="https://w3id.org/cedricdcc/my-ontologies/test-ontology/1.0.0/test-ontology.jsonld"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/ld+json"/>
+    <dct:format>application/ld+json</dct:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0#dist-2">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dcat:accessURL rdf:resource="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/sensor-ontology.rdf"/>
+    <dcat:downloadURL rdf:resource="https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0/sensor-ontology.rdf"/>
+    <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/rdf+xml"/>
+    <dct:format>application/rdf+xml</dct:format>
+  </rdf:Description>
+</rdf:RDF>

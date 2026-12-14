@@ -1,0 +1,140 @@
+{
+  "schema_version": "1",
+  "w3id_prefix": "cedricdcc/my-ontologies",
+  "pid_base_url": "https://w3id.org",
+  "artifact_base_url": "https://cedricdcc.github.io/my-ontologies",
+  "title": "My Test Ontologies",
+  "description": "Test semantic artefact catalog built with the Radical Transparency Catalog GitHub Action.",
+  "updated_at": "2026-12-14T16:40:13Z",
+  "resources": {
+    "sensor-ontology": {
+      "id": "sensor-ontology",
+      "latest_version": "1.0.0",
+      "status": "active",
+      "default_format": "text/turtle",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "issued": "2026-12-14T16:40:13Z",
+          "predecessor": null,
+          "content_hash": "abf91d9a96446d79096df023434f0a0e5461dcb775ccacd79ce632836334143d",
+          "formats": {
+            "text/turtle": "sensor-ontology.ttl",
+            "text/html": "sensor-ontology.html",
+            "application/ld+json": "sensor-ontology.jsonld",
+            "application/rdf+xml": "sensor-ontology.rdf"
+          },
+          "files": [
+            "index.html",
+            "linkset",
+            "linkset.json",
+            "sensor-ontology.html",
+            "sensor-ontology.jsonld",
+            "sensor-ontology.rdf",
+            "sensor-ontology.ttl"
+          ],
+          "profiles": [
+            "https://w3id.org/mod/profile/owl-ontology"
+          ],
+          "describedby": "https://cedricdcc.github.io/my-ontologies/sensor-ontology/1.0.0/sensor-ontology.html",
+          "release_doi": null,
+          "title": "Sensor Deployment Ontology",
+          "description": "A minimal OWL 2 test ontology describing sensor platforms, deployments, and calibrations.",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "creators": [
+            "https://github.com/cedricdcc"
+          ],
+          "publishers": [],
+          "resource_type": "http://www.w3.org/2002/07/owl#Ontology",
+          "status": "active"
+        }
+      ]
+    },
+    "test-ontology": {
+      "id": "test-ontology",
+      "latest_version": "1.0.0",
+      "status": "active",
+      "default_format": "text/turtle",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "issued": "2026-12-14T16:40:13Z",
+          "predecessor": null,
+          "content_hash": "2cd34989cb4eee2a9c290d4c880dd4ec917a99f31aa7b9b1c7519c01774251df",
+          "formats": {
+            "text/turtle": "test-ontology.ttl",
+            "text/html": "test-ontology.html",
+            "application/ld+json": "test-ontology.jsonld",
+            "application/rdf+xml": "test-ontology.rdf"
+          },
+          "files": [
+            "index.html",
+            "linkset",
+            "linkset.json",
+            "test-ontology.html",
+            "test-ontology.jsonld",
+            "test-ontology.rdf",
+            "test-ontology.ttl"
+          ],
+          "profiles": [
+            "https://w3id.org/mod/profile/owl-ontology"
+          ],
+          "describedby": "https://cedricdcc.github.io/my-ontologies/test-ontology/1.0.0/test-ontology.html",
+          "release_doi": null,
+          "title": "Test Observation Ontology",
+          "description": "A minimal OWL 2 test ontology for validating the Radical Transparency Catalog GitHub Action.",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "creators": [
+            "https://github.com/cedricdcc"
+          ],
+          "publishers": [],
+          "resource_type": "http://www.w3.org/2002/07/owl#Ontology",
+          "status": "active"
+        }
+      ]
+    },
+    "unit-vocab": {
+      "id": "unit-vocab",
+      "latest_version": "1.0.0",
+      "status": "active",
+      "default_format": "application/rdf+xml",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "issued": "2026-12-14T16:40:13Z",
+          "predecessor": null,
+          "content_hash": "0a26ddfbbd3fb573234ccd233221c63f2e5a3d6e1f63918e444bce2c9e16e62c",
+          "formats": {
+            "application/rdf+xml": "unit-vocab.rdf",
+            "text/html": "unit-vocab.html",
+            "text/turtle": "unit-vocab.ttl",
+            "application/ld+json": "unit-vocab.jsonld"
+          },
+          "files": [
+            "index.html",
+            "linkset",
+            "linkset.json",
+            "unit-vocab.html",
+            "unit-vocab.jsonld",
+            "unit-vocab.rdf",
+            "unit-vocab.ttl"
+          ],
+          "profiles": [
+            "https://www.w3.org/2004/02/skos/core"
+          ],
+          "describedby": "https://cedricdcc.github.io/my-ontologies/unit-vocab/1.0.0/unit-vocab.html",
+          "release_doi": null,
+          "title": "Measurement Units Vocabulary",
+          "description": "A minimal SKOS controlled vocabulary of measurement units serialized in RDF/XML.",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "creators": [
+            "https://github.com/cedricdcc"
+          ],
+          "publishers": [],
+          "resource_type": "http://www.w3.org/2004/02/skos/core#ConceptScheme",
+          "status": "active"
+        }
+      ]
+    }
+  }
+}

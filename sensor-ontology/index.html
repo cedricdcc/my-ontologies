@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sensor Deployment Ontology (1.0.0)</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 900px; margin: 2rem auto; padding: 0 1rem; line-height: 1.6; color: #1f2937; }
+    h1, h2 { color: #0f172a; }
+    code { background: #f1f5f9; padding: 0.15rem 0.35rem; border-radius: 4px; font-size: 0.92em; }
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0 2rem; }
+    th, td { text-align: left; border: 1px solid #cbd5e1; padding: 0.5rem 0.75rem; vertical-align: top; }
+    th { background: #f8fafc; }
+    dl { display: grid; grid-template-columns: max-content 1fr; gap: 0.35rem 1.25rem; }
+    dt { font-weight: 600; }
+    dd { margin: 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Sensor Deployment Ontology</h1>
+      <p>A minimal OWL 2 test ontology describing sensor platforms, deployments, and calibrations.</p>
+    </header>
+
+    <section>
+      <h2>Metadata</h2>
+      <dl>
+        <dt>Namespace IRI</dt>
+        <dd><code>https://w3id.org/cedricdcc/my-ontologies/sensor-ontology</code></dd>
+        <dt>Version IRI</dt>
+        <dd><code>https://w3id.org/cedricdcc/my-ontologies/sensor-ontology/1.0.0</code></dd>
+        <dt>Version</dt>
+        <dd><code>1.0.0</code></dd>
+        <dt>Created</dt>
+        <dd>2026-12-14</dd>
+        <dt>License</dt>
+        <dd><a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</a></dd>
+        <dt>Creator</dt>
+        <dd><a href="https://github.com/cedricdcc">https://github.com/cedricdcc</a></dd>
+        <dt>Serializations</dt>
+        <dd>
+          <a href="sensor-ontology.ttl">Turtle (<code>.ttl</code>)</a> |
+          <a href="sensor-ontology.jsonld">JSON-LD (<code>.jsonld</code>)</a> |
+          <a href="sensor-ontology.rdf">RDF/XML (<code>.rdf</code>)</a>
+        </dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Classes</h2>
+      <table>
+        <thead>
+          <tr><th>Term</th><th>IRI</th><th>Description</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Sensor Platform</strong></td>
+            <td><code>:SensorPlatform</code></td>
+            <td>A physical or virtual structure that hosts one or more sensors during deployment.</td>
+          </tr>
+          <tr>
+            <td><strong>Deployment</strong></td>
+            <td><code>:Deployment</code></td>
+            <td>The operational placement of a sensor on a platform over a defined period.</td>
+          </tr>
+          <tr>
+            <td><strong>Calibration</strong></td>
+            <td><code>:Calibration</code></td>
+            <td>A documented verification or adjustment of sensor measurement accuracy.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Object Properties</h2>
+      <table>
+        <thead>
+          <tr><th>Term</th><th>Domain</th><th>Range</th><th>Description</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>:hostedOn</code></td>
+            <td><code>:Deployment</code></td>
+            <td><code>:SensorPlatform</code></td>
+            <td>Relates a deployment to the sensor platform hosting the instrument.</td>
+          </tr>
+          <tr>
+            <td><code>:hasCalibration</code></td>
+            <td><code>:Deployment</code></td>
+            <td><code>:Calibration</code></td>
+            <td>Relates a deployment to a calibration record performed for that deployment.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Datatype Properties</h2>
+      <table>
+        <thead>
+          <tr><th>Term</th><th>Domain</th><th>Range</th><th>Description</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>:calibrationDate</code></td>
+            <td><code>:Calibration</code></td>
+            <td><code>xsd:date</code></td>
+            <td>The calendar date when a calibration procedure was completed.</td>
+          </tr>
+          <tr>
+            <td><code>:accuracyPercentage</code></td>
+            <td><code>:Calibration</code></td>
+            <td><code>xsd:double</code></td>
+            <td>The nominal accuracy percentage established by calibration.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>

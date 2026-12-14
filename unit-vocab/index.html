@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Measurement Units Vocabulary (1.0.0)</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 900px; margin: 2rem auto; padding: 0 1rem; line-height: 1.6; color: #1f2937; }
+    h1, h2 { color: #0f172a; }
+    code { background: #f1f5f9; padding: 0.15rem 0.35rem; border-radius: 4px; font-size: 0.92em; }
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0 2rem; }
+    th, td { text-align: left; border: 1px solid #cbd5e1; padding: 0.5rem 0.75rem; vertical-align: top; }
+    th { background: #f8fafc; }
+    dl { display: grid; grid-template-columns: max-content 1fr; gap: 0.35rem 1.25rem; }
+    dt { font-weight: 600; }
+    dd { margin: 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Measurement Units Vocabulary</h1>
+      <p>A minimal SKOS controlled vocabulary of measurement units serialized in RDF/XML.</p>
+    </header>
+
+    <section>
+      <h2>Metadata</h2>
+      <dl>
+        <dt>Namespace IRI</dt>
+        <dd><code>https://w3id.org/cedricdcc/my-ontologies/unit-vocab</code></dd>
+        <dt>Version</dt>
+        <dd><code>1.0.0</code></dd>
+        <dt>License</dt>
+        <dd><a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</a></dd>
+        <dt>Creator</dt>
+        <dd><a href="https://github.com/cedricdcc">https://github.com/cedricdcc</a></dd>
+        <dt>Serializations</dt>
+        <dd>
+          <a href="unit-vocab.rdf">RDF/XML (<code>.rdf</code>)</a> |
+          <a href="unit-vocab.ttl">Turtle (<code>.ttl</code>)</a> |
+          <a href="unit-vocab.jsonld">JSON-LD (<code>.jsonld</code>)</a>
+        </dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Concepts</h2>
+      <table>
+        <thead>
+          <tr><th>Preferred Label</th><th>IRI</th><th>Notation</th><th>Definition</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>degree Celsius</strong></td>
+            <td><code>:DegreeCelsius</code></td>
+            <td><code>degC</code></td>
+            <td>A derived SI unit of temperature on the Celsius scale.</td>
+          </tr>
+          <tr>
+            <td><strong>meter</strong></td>
+            <td><code>:Meter</code></td>
+            <td><code>m</code></td>
+            <td>The SI base unit of length.</td>
+          </tr>
+          <tr>
+            <td><strong>second</strong></td>
+            <td><code>:Second</code></td>
+            <td><code>s</code></td>
+            <td>The SI base unit of time.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>

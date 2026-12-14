@@ -1,0 +1,36 @@
+name: Publish RT Ontology Catalog
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Build RT Catalog, Linksets, Sitemaps & Nginx Config
+        id: rt
+        uses: cedricdcc/RT-catalog-of-ontologies-and-vocabularies-action@main
+        with:
+          w3id_prefix: cedricdcc/my-ontologies
+          artifact_base_url: https://cedricdcc.github.io/my-ontologies
+          manifest_path: .rt-manifest.yaml
+          auto_transcode: "true"
+          transcode_formats: ttl,jsonld,rdf
+          linkset_formats: both
+          publish_api_catalog: "true"
+          previous_version_source: gh-pages
+          publish_gh_pages: ${{ github.event_name != 'pull_request' && 'true' || 'false' }}
+          w3id_repo_token: ${{ secrets.W3ID_APP_TOKEN }}
+          w3id_update_mode: ${{ github.event_name != 'pull_request' && 'pr' || 'artifact-only' }}
+          validate_nginx: "true"
+          upload_artifact: "true"

@@ -1,0 +1,35 @@
+collection:
+  title: "My Test Ontologies"
+  description: "Test semantic artefact catalog built with the Radical Transparency Catalog GitHub Action."
+  publish_api_catalog: true
+
+resources:
+  - id: test-ontology
+    source_dir: test-ontology
+    version_source: owl:versionInfo
+    default_format: text/turtle
+    auto_transcode: true
+    profiles:
+      - https://w3id.org/mod/profile/owl-ontology
+    describedby: https://cedricdcc.github.io/my-ontologies/test-ontology/1.0.0/test-ontology.html
+    status: active
+
+  - id: sensor-ontology
+    source_dir: sensor-ontology
+    version_source: owl:versionInfo
+    default_format: text/turtle
+    auto_transcode: true
+    profiles:
+      - https://w3id.org/mod/profile/owl-ontology
+    describedby: https://cedricdcc.github.io/my-ontologies/sensor-ontology/1.0.0/sensor-ontology.html
+    status: active
+
+  - id: unit-vocab
+    source_dir: unit-vocab
+    version_source: dct:hasVersion
+    default_format: application/rdf+xml
+    auto_transcode: true
+    profiles:
+      - https://www.w3.org/2004/02/skos/core
+    describedby: https://cedricdcc.github.io/my-ontologies/unit-vocab/1.0.0/unit-vocab.html
+    status: active

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:dct="http://purl.org/dc/terms/">
+
+  <skos:ConceptScheme rdf:about="https://w3id.org/cedricdcc/my-ontologies/unit-vocab">
+    <dct:title xml:lang="en">Measurement Units Vocabulary</dct:title>
+    <dct:description xml:lang="en">A minimal SKOS controlled vocabulary of measurement units serialized in RDF/XML.</dct:description>
+    <dct:hasVersion>1.0.0</dct:hasVersion>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:creator rdf:resource="https://github.com/cedricdcc"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/cedricdcc/my-ontologies/unit-vocab#DegreeCelsius"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/cedricdcc/my-ontologies/unit-vocab#Meter"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/cedricdcc/my-ontologies/unit-vocab#Second"/>
+  </skos:ConceptScheme>
+
+  <skos:Concept rdf:about="https://w3id.org/cedricdcc/my-ontologies/unit-vocab#DegreeCelsius">
+    <skos:inScheme rdf:resource="https://w3id.org/cedricdcc/my-ontologies/unit-vocab"/>
+    <skos:topConceptOf rdf:resource="https://w3id.org/cedricdcc/my-ontologies/unit-vocab"/>
+    <skos:prefLabel xml:lang="en">degree Celsius</skos:prefLabel>
+    <skos:notation>degC</skos:notation>
+    <skos:definition xml:lang="en">A derived SI unit of temperature on the Celsius scale.</skos:definition>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="https://w3id.org/cedricdcc/my-ontologies/unit-vocab#Meter">
+    <skos:inScheme rdf:resource="https://w3id.org/cedricdcc/my-ontologies/unit-vocab"/>
+    <skos:topConceptOf rdf:resource="https://w3id.org/cedricdcc/my-ontologies/unit-vocab"/>
+    <skos:prefLabel xml:lang="en">meter</skos:prefLabel>
+    <skos:notation>m</skos:notation>
+    <skos:definition xml:lang="en">The SI base unit of length.</skos:definition>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="https://w3id.org/cedricdcc/my-ontologies/unit-vocab#Second">
+    <skos:inScheme rdf:resource="https://w3id.org/cedricdcc/my-ontologies/unit-vocab"/>
+    <skos:topConceptOf rdf:resource="https://w3id.org/cedricdcc/my-ontologies/unit-vocab"/>
+    <skos:prefLabel xml:lang="en">second</skos:prefLabel>
+    <skos:notation>s</skos:notation>
+    <skos:definition xml:lang="en">The SI base unit of time.</skos:definition>
+  </skos:Concept>
+
+</rdf:RDF>
